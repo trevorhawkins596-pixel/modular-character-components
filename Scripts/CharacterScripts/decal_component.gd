@@ -20,10 +20,12 @@ class_name DecalComponent
 @onready var front_logo: Sprite2D = $ShirtViewPort/FrontLogo
 @onready var back_logo: Sprite2D = $ShirtViewPort/BackLogo
 
-const TORSO_SIZE := Vector2(512, 384)
-const ARM_SIZE := Vector2(256, 256)
+const TORSO_SIZE := Vector2(512, 256)
+const ARM_SIZE := Vector2(128, 512)
 const SHIRT_SIZE := Vector2(512, 384)
 
+const LOGO_KEYS := ["front_logo", "back_logo"]
+const LOGO_MAX_Y := SHIRT_SIZE.y - 128.0   # keeps logos out of the bottom 128px sleeve band
 var is_ready := false
 
 var torso := SpriteLayerCompositor.new()
@@ -72,13 +74,13 @@ func _ready() -> void:
 	torso_skin.position = TORSO_SIZE / 2.0
 	front_torso_tattoo.position = TORSO_SIZE / 2.0 - Vector2(128, 0)
 	back_torso_tattoo.position = TORSO_SIZE / 2.0 + Vector2(128, 0)
-	left_arm_skin.position = ARM_SIZE / 2.0
-	left_arm_tattoo.position = Vector2(128, 512)
-	right_arm_skin.position = ARM_SIZE / 2.0
+	left_arm_skin.position = Vector2(64, 256)
+	left_arm_tattoo.position = Vector2(54, 58)
+	right_arm_skin.position = Vector2(64, 256)
 	right_arm_tattoo.position = Vector2(54, 58)
-	shirt_texture.position = SHIRT_SIZE / 2.0
-	front_logo.position = SHIRT_SIZE / 2.0 - Vector2(128, 0)
-	back_logo.position = SHIRT_SIZE / 2.0 + Vector2(128, 0)
+	shirt_texture.position = Vector2(256, 192)
+	front_logo.position = SHIRT_SIZE / 2.0 - Vector2(128, +128)
+	back_logo.position = SHIRT_SIZE / 2.0 + Vector2(384, +128)
 
 	is_ready = true
 # ============================================================
@@ -108,9 +110,16 @@ func get_part_transform(keys: Array) -> Dictionary:
 		return {}
 	return _key_to_group[keys[0]].get_part_transform(keys)
 
+
+
 func apply_part_transform(keys: Array, saved: Dictionary) -> void:
 	if keys.is_empty() or not _key_to_group.has(keys[0]):
 		return
+	if keys[0] in LOGO_KEYS:
+		var pos: Vector2 = saved.get("position", Vector2.ZERO)
+		pos.y = clamp(pos.y, 0.0, LOGO_MAX_Y)
+		saved = saved.duplicate()
+		saved["position"] = pos
 	_key_to_group[keys[0]].apply_part_transform(keys, saved)
 
 func apply_saved_transforms(data: CharacterData) -> void:
@@ -118,6 +127,26 @@ func apply_saved_transforms(data: CharacterData) -> void:
 		var saved := data.get_part_transform(key)
 		if not saved.is_empty():
 			apply_part_transform([key], saved)
+
+func apply_tattoos_from_data(data: CharacterData) -> void:
+	set_texture("front_torso_tattoo", CharacterClothes.tattoos[data.front_tattoo_index])
+	set_texture("back_torso_tattoo", CharacterClothes.tattoos[data.back_tattoo_index])
+	set_texture("left_arm_tattoo", CharacterClothes.tattoos[data.left_tattoo_index])
+	set_texture("right_arm_tattoo", CharacterClothes.tattoos[data.right_tattoo_index])
+
+func apply_shirt_from_data(data: CharacterData) -> void:
+	set_texture("shirt_texture", CharacterClothes.shirts[data.shirt_index])
+	set_texture("front_logo", CharacterClothes.logos[data.front_logo_index])
+	set_texture("back_logo", CharacterClothes.logos[data.back_logo_index])
+
+func apply_body_decals_from_data(data: CharacterData, skin_texture: Texture2D, skin_color: Color) -> void:
+	set_color("torso_skin", skin_color)
+	set_color("left_arm_skin", skin_color)
+	set_color("right_arm_skin", skin_color)
+	apply_tattoos_from_data(data)
+	apply_shirt_from_data(data)
+	apply_saved_transforms(data)
+
 # ============================================================
 # BAKE — call once per equipped mesh target after texture/color changes settle
 # ============================================================

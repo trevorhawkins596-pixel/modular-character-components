@@ -92,3 +92,7 @@ var hats: Array[PackedScene] = [
 var tattoos: Array[Texture2D] = [
 	preload("res://Assets/CharacterSystem/Tattoos/anchor.png"),
 ]
+
+var logos: Array[Texture2D] = [
+	preload("res://Assets/CharacterSystem/Tattoos/anchor.png"),
+]

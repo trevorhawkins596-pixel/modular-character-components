@@ -217,7 +217,7 @@ func nudge_rotation(keys: Array, delta: float) -> void:
 
 		if secondary:
 			secondary.rotation_degrees = -primary.rotation_degrees
-func bake_onto(mesh_instance: MeshInstance3D, surface_index: int = 0) -> void:
+func bake_onto(mesh_instance: MeshInstance3D, surface_index: int = 0, transparent: bool = false) -> void:
 	if mesh_instance == null:
 		return
 
@@ -227,7 +227,13 @@ func bake_onto(mesh_instance: MeshInstance3D, surface_index: int = 0) -> void:
 		mat = StandardMaterial3D.new()
 		mesh_instance.set_surface_override_material(surface_index, mat)
 
-	mat.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
-	mat.cull_mode = BaseMaterial3D.CULL_DISABLED
+	if transparent:
+		mat.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+		mat.cull_mode = BaseMaterial3D.CULL_DISABLED
+	else:
+		mat.transparency = BaseMaterial3D.TRANSPARENCY_DISABLED
+		mat.cull_mode = BaseMaterial3D.CULL_BACK
+
 	mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	mat.albedo_texture = viewport.get_texture()
+	

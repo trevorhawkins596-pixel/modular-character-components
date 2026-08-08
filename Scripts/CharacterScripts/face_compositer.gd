@@ -196,7 +196,7 @@ func apply_face_texture(mesh: MeshComponent) -> void:
 		return
 
 	# Bake this compositor's viewport onto the face mesh.
-	compositor.bake_onto(face_mesh, 0)
+	compositor.bake_onto(mesh.get_current_face_mesh(), 0, true)  
 
 
 # ============================================================

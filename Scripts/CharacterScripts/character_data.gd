@@ -41,6 +41,9 @@ class_name CharacterData
 @export var left_tattoo_index: int = 0
 @export var right_tattoo_index: int = 0
 
+@export var front_logo_index: int = 0
+@export var back_logo_index: int = 0
+
 
 @export var skin_color: Color = Color(1.0, 0.783, 0.648, 1.0)
 @export var hair_color: Color = Color(0.24, 0.09, 0.019, 1.0)

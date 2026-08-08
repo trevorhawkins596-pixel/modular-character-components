@@ -165,12 +165,30 @@ static func build(mesh: MeshComponent, face: FaceComponent, decals: DecalCompone
 
 		Category.CLOTHING: {
 			"options": [], "apply": func(_i): pass, "transform_keys": [],
-			"sub_categories": [Category.SHIRT, Category.PANTS, Category.SHOES, Category.HAT],
+			"sub_categories": [Category.SHIRT, Category.FRONT_LOGO, Category.BACK_LOGO, Category.PANTS, Category.SHOES, Category.HAT],
 		},
 		Category.SHIRT: {
 			"options": CharacterClothes.shirts,
-			"apply": func(i): character_data.shirt_index = i; mesh.apply_shirt_texture(CharacterClothes.shirts[i]),
+			"apply": func(i):
+				character_data.shirt_index = i
+				mesh.apply_shirt_texture(CharacterClothes.shirts[i]),
 			"transform_keys": [], "allowed_ops": ["style_cycle"],
+		},
+		Category.FRONT_LOGO: {
+			"options": CharacterClothes.logos,
+			"apply": func(i):
+				character_data.front_logo_index = i
+				decals.set_texture("front_logo", CharacterClothes.logos[i]),
+			"transform_target": decals, "transform_keys": ["front_logo"],
+			"allowed_ops": ["position_y", "scale"],
+		},
+		Category.BACK_LOGO: {
+			"options": CharacterClothes.logos,
+			"apply": func(i):
+				character_data.back_logo_index = i
+				decals.set_texture("back_logo", CharacterClothes.logos[i]),
+			"transform_target": decals, "transform_keys": ["back_logo"],
+			"allowed_ops": ["position_y", "scale"],
 		},
 		Category.PANTS: {
 			"options": CharacterClothes.pants,
@@ -187,7 +205,7 @@ static func build(mesh: MeshComponent, face: FaceComponent, decals: DecalCompone
 			"apply": func(i): character_data.hat_model_index = i; mesh.apply_hat(i),
 			"transform_keys": [],
 		},
-Category.TATTOO: {
+		Category.TATTOO: {
 			"options": [], "apply": func(_i): pass, "transform_keys": [],
 			"sub_categories": [Category.FRONT_TATTOO, Category.BACK_TATTOO, Category.LEFT_TATTOO, Category.RIGHT_TATTOO],
 		},

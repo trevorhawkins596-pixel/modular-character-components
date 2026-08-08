@@ -58,7 +58,6 @@ func apply_data(data: CharacterData) -> void:
 	mesh.apply_glasses_vertical_offset(data.glasses_vertical_offset)
 
 	mesh.apply_shirt_model(data.shirt_model_index)
-	mesh.apply_shirt_texture(CharacterClothes.shirts[data.shirt_index])
 
 	mesh.apply_pants_model(data.pants_model_index)
 	mesh.apply_pants_texture(CharacterClothes.pants[data.pants_index])
@@ -66,15 +65,7 @@ func apply_data(data: CharacterData) -> void:
 	mesh.apply_shoe_model(data.shoe_model_index)
 	mesh.apply_shoe_texture(CharacterClothes.shoes[data.shoe_index])
 
-	decals.set_texture("torso_skin", mesh.current_skin_texture)
-	decals.set_color("torso_skin", data.skin_color)
-
-	decals.set_texture("left_arm_skin", mesh.current_skin_texture)
-	decals.set_color("left_arm_skin", data.skin_color)
-
-	decals.set_texture("right_arm_skin", mesh.current_skin_texture)
-	decals.set_color("right_arm_skin", data.skin_color)
-
+	decals.apply_body_decals_from_data(data, mesh.current_skin_texture, data.skin_color)
 	mesh.apply_decal_skin()
 
 	while not decals.is_ready:
@@ -84,6 +75,7 @@ func apply_data(data: CharacterData) -> void:
 	decals.bake_torso(mesh.get_torso_mesh())
 	decals.bake_left_arm(mesh.get_left_arm_mesh())
 	decals.bake_right_arm(mesh.get_right_arm_mesh())
+	mesh.bake_shirt_decal()
 	print("FINAL FACE TEX:", mesh.get_current_face_mesh().get_surface_override_material(0))
 	print("FINAL FRAME:", Engine.get_process_frames())
 

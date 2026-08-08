@@ -280,7 +280,6 @@ func apply_glasses_vertical_offset(offset: float) -> void:
 
 func apply_shirt_model(index: int) -> void:
 	current_shirt_model_index = index
-
 	if current_shirt_instance:
 		current_shirt_instance.queue_free()
 		current_shirt_instance = null
@@ -294,11 +293,11 @@ func apply_shirt_model(index: int) -> void:
 	if shirt_mesh:
 		shirt_mesh.skeleton = shirt_mesh.get_path_to(skeleton)
 		_apply_both_blends_to_mesh(shirt_mesh)
-		_disable_culling_all_surfaces(shirt_mesh)
-		if current_shirt_texture:
-			_set_albedo_texture(shirt_mesh, 0, current_shirt_texture)
 
 	current_shirt_instance = new_shirt
+	if current_shirt_texture:
+		decals.set_texture("shirt_texture", current_shirt_texture)
+	bake_shirt_decal()   # new mesh instance needs the live viewport texture attached
 	_update_visibility("torso", "l_upper_arm", "r_upper_arm", "l_lower_arm", "r_lower_arm",
 		CharacterClothes.SHIRT_HIDDEN_MESHES.get(current_shirt_model_index, []))
 
@@ -308,7 +307,15 @@ func apply_shirt_texture(texture: Texture2D) -> void:
 		var m := _find_first_mesh_instance(current_shirt_instance)
 		if m:
 			_set_albedo_texture(m, 0, texture)
+			bake_shirt_decal()
 
+func bake_shirt_decal() -> void:
+	_bake_shirt_if_ready()
+
+func _bake_shirt_if_ready() -> void:
+	var shirt_mesh := get_shirt_mesh()
+	if shirt_mesh:
+		decals.bake_shirt(shirt_mesh)
 
 # ============================================================
 # PANTS (mesh + skin-tight variants)
@@ -442,13 +449,8 @@ func _apply_skin_to_mesh(mesh_instance: MeshInstance3D, surface_index: int = 0) 
 	mat.albedo_color = current_skin_color
 
 func apply_decal_skin() -> void:
-	decals.set_texture("torso_skin", current_skin_texture)
 	decals.set_color("torso_skin", current_skin_color)
-
-	decals.set_texture("left_arm_skin", current_skin_texture)
 	decals.set_color("left_arm_skin", current_skin_color)
-
-	decals.set_texture("right_arm_skin", current_skin_texture)
 	decals.set_color("right_arm_skin", current_skin_color)
 # ============================================================
 # GENERIC PART INTERFACE — used by ColorEditor / TransformEditor

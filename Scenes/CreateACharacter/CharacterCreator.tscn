@@ -101,6 +101,7 @@ stream_10 = ExtResource("65_clp33")
 script = ExtResource("1_y3ay6")
 
 [node name="Character" parent="." instance=ExtResource("2_sjfhx")]
+transform = Transform3D(0.9234917, 0, 0.3836185, 0, 1, 0, -0.3836185, 0, 0.9234917, 0, 0, 0)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_naii5")

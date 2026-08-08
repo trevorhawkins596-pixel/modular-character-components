@@ -47,7 +47,8 @@ const ROTATION_STEP := 5.0
 
 const WIDE_SHOT_CATEGORIES := [
 	CharacterCreator.Category.BODY, CharacterCreator.Category.CLOTHING,
-	CharacterCreator.Category.SHIRT, CharacterCreator.Category.PANTS,
+	CharacterCreator.Category.SHIRT, CharacterCreator.Category.FRONT_LOGO,
+	CharacterCreator.Category.BACK_LOGO, CharacterCreator.Category.PANTS,
 	CharacterCreator.Category.SHOES, CharacterCreator.Category.HAT,
 	CharacterCreator.Category.TATTOO, CharacterCreator.Category.FRONT_TATTOO,
 	CharacterCreator.Category.BACK_TATTOO,
