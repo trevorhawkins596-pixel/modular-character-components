@@ -1,0 +1,83 @@
+[gd_scene load_steps=5 format=3 uid="uid://doeplsotnt23a"]
+
+[ext_resource type="Script" uid="uid://d0veyqf65iu54" path="res://Shaders/blob.gd" id="1_syqn5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uhjfq"]
+size = Vector2(2, 128)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wm2og"]
+size = Vector2(125, 2)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rv03e"]
+radius = 16.0
+
+[node name="LavaLampViewPort" type="SubViewport"]
+size = Vector2i(128, 128)
+
+[node name="Node2D" type="Node2D" parent="."]
+position = Vector2(64, 64)
+
+[node name="ColorRect" type="ColorRect" parent="Node2D"]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.9541305, 0, 0.48194456, 1)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Node2D"]
+position = Vector2(-64, 64)
+
+[node name="LeftWall" type="CollisionShape2D" parent="Node2D/StaticBody2D"]
+position = Vector2(1, -64)
+shape = SubResource("RectangleShape2D_uhjfq")
+
+[node name="RightWall" type="CollisionShape2D" parent="Node2D/StaticBody2D"]
+position = Vector2(128, -64)
+shape = SubResource("RectangleShape2D_uhjfq")
+
+[node name="Bottom" type="CollisionShape2D" parent="Node2D/StaticBody2D"]
+position = Vector2(64.5, -1)
+shape = SubResource("RectangleShape2D_wm2og")
+
+[node name="Top" type="CollisionShape2D" parent="Node2D/StaticBody2D"]
+position = Vector2(64.5, -127)
+shape = SubResource("RectangleShape2D_wm2og")
+
+[node name="Blob1" type="RigidBody2D" parent="Node2D"]
+position = Vector2(-63, 63)
+script = ExtResource("1_syqn5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Blob1"]
+position = Vector2(32, -64)
+shape = SubResource("CircleShape2D_rv03e")
+
+[node name="Polygon2D" type="Polygon2D" parent="Node2D/Blob1"]
+
+[node name="Blob2" type="RigidBody2D" parent="Node2D"]
+position = Vector2(-63, 63)
+script = ExtResource("1_syqn5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Blob2"]
+position = Vector2(32, -64)
+shape = SubResource("CircleShape2D_rv03e")
+
+[node name="Polygon2D" type="Polygon2D" parent="Node2D/Blob2"]
+
+[node name="Blob3" type="RigidBody2D" parent="Node2D"]
+position = Vector2(-63, 63)
+script = ExtResource("1_syqn5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Blob3"]
+position = Vector2(32, -64)
+shape = SubResource("CircleShape2D_rv03e")
+
+[node name="Polygon2D" type="Polygon2D" parent="Node2D/Blob3"]
+
+[node name="Blob4" type="RigidBody2D" parent="Node2D"]
+position = Vector2(-63, 63)
+script = ExtResource("1_syqn5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Blob4"]
+position = Vector2(32, -64)
+shape = SubResource("CircleShape2D_rv03e")
+
+[node name="Polygon2D" type="Polygon2D" parent="Node2D/Blob4"]
+color = Color(0.8761404, 4.813075e-06, 0.53809965, 1)

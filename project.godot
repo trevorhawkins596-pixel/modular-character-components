@@ -1,0 +1,55 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="CustomCharacterGame"
+run/main_scene="uid://b8clb5jh48a7h"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+config/icon="res://Assets/icon.svg"
+
+[audio]
+
+buses/default_bus_layout="res://Themes/default_bus_layout.tres"
+
+[autoload]
+
+CharacterParts="*res://Scripts/Autoload/CharacterParts.gd"
+CharacterPalettes="*res://Scripts/Autoload/CharacterPalettes.gd"
+CharacterClothes="*res://Scripts/Autoload/CharacterClothes.gd"
+GameManager="*res://Scripts/Autoload/GameManager.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+
+[file_customization]
+
+folder_colors={
+"res://Assets/": "green",
+"res://Scenes/": "orange",
+"res://Scenes/HeadScene/": "orange",
+"res://Scripts/": "red",
+"res://Themes/": "blue"
+}
+
+[input]
+
+next_face={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":69,"key_label":0,"unicode":101,"location":0,"echo":false,"script":null)
+]
+}
+next_head={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":81,"key_label":0,"unicode":113,"location":0,"echo":false,"script":null)
+]
+}

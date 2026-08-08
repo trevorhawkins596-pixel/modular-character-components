@@ -1,0 +1,425 @@
+[gd_scene load_steps=77 format=3 uid="uid://b8clb5jh48a7h"]
+
+[ext_resource type="Script" uid="uid://dovy4ucars780" path="res://Scripts/charactercreator.gd" id="1_2g13a"]
+[ext_resource type="PackedScene" uid="uid://bikxavfjoiekn" path="res://Scenes/Character.tscn" id="2_qkqt1"]
+[ext_resource type="Texture2D" uid="uid://wcdyhdwr5d83" path="res://Assets/UI/CreateMenu/TopBar/head_normal.png" id="4_mg1pg"]
+[ext_resource type="Texture2D" uid="uid://h7bi0yjija80" path="res://Assets/UI/CreateMenu/TopBar/head_pressed.png" id="5_cs2p1"]
+[ext_resource type="Texture2D" uid="uid://dj4835v85laq0" path="res://Assets/UI/CreateMenu/TopBar/head_hover.png" id="6_1wkbs"]
+[ext_resource type="Texture2D" uid="uid://bqkvu6y5nqr5h" path="res://Assets/UI/CreateMenu/Transform/up_normal.png" id="7_4dvvm"]
+[ext_resource type="Texture2D" uid="uid://d1vamc7ifk216" path="res://Assets/UI/CreateMenu/TopBar/hair_normal.png" id="7_cl3he"]
+[ext_resource type="Texture2D" uid="uid://demkr02v5a2vp" path="res://Assets/UI/CreateMenu/TopBar/hair_pressed.png" id="8_442d8"]
+[ext_resource type="Texture2D" uid="uid://botdx1m2vvuuj" path="res://Assets/UI/CreateMenu/Transform/up_select.png" id="8_lsg0l"]
+[ext_resource type="Texture2D" uid="uid://cde27es8ul8lx" path="res://Assets/UI/CreateMenu/TopBar/hair_hover.png" id="9_a132r"]
+[ext_resource type="Texture2D" uid="uid://b6juf3sa1fivo" path="res://Assets/UI/CreateMenu/Transform/up_hover.png" id="9_knnnk"]
+[ext_resource type="Texture2D" uid="uid://cgfxfjfak4sjo" path="res://Assets/UI/CreateMenu/TopBar/eyebrow_normal.png" id="10_5wcdr"]
+[ext_resource type="Texture2D" uid="uid://bohpl5xq7u2d1" path="res://Assets/UI/CreateMenu/Transform/down_normal.png" id="10_rx6us"]
+[ext_resource type="Texture2D" uid="uid://crfrt7w2oetb8" path="res://Assets/UI/CreateMenu/TopBar/eyebrow_pressed.png" id="11_jpkqm"]
+[ext_resource type="Texture2D" uid="uid://cwibayc812p3j" path="res://Assets/UI/CreateMenu/Transform/down_select.png" id="11_qkqt1"]
+[ext_resource type="Texture2D" uid="uid://dxw7cnqvk4udg" path="res://Assets/UI/CreateMenu/Transform/down_hover.png" id="12_8lrf1"]
+[ext_resource type="Texture2D" uid="uid://c472prjxc4huu" path="res://Assets/UI/CreateMenu/TopBar/eyebrow_hover.png" id="12_x4mmd"]
+[ext_resource type="Texture2D" uid="uid://dy133blgdvv1r" path="res://Assets/UI/CreateMenu/Transform/in_normal.png" id="13_gqv1j"]
+[ext_resource type="Texture2D" uid="uid://djpxn46nyv013" path="res://Assets/UI/CreateMenu/TopBar/eye_normal.png" id="13_mnioa"]
+[ext_resource type="Texture2D" uid="uid://ucepkknvunpk" path="res://Assets/UI/CreateMenu/Transform/in_select.png" id="14_ib23h"]
+[ext_resource type="Texture2D" uid="uid://dd4hkjynoe3ui" path="res://Assets/UI/CreateMenu/TopBar/eye_pressed.png" id="14_qtj4g"]
+[ext_resource type="Texture2D" uid="uid://d1r2oayrm6874" path="res://Assets/UI/CreateMenu/TopBar/eye_hover.png" id="15_xqhxy"]
+[ext_resource type="Texture2D" uid="uid://iu4g1g05mhe4" path="res://Assets/UI/CreateMenu/Transform/in_hover.png" id="15_yag61"]
+[ext_resource type="Texture2D" uid="uid://2l0eolr5e7ar" path="res://Assets/UI/CreateMenu/TopBar/nose_normal.png" id="16_fxwws"]
+[ext_resource type="Texture2D" uid="uid://copgry8cnqfcy" path="res://Assets/UI/CreateMenu/Transform/out_normal.png" id="16_o5bkk"]
+[ext_resource type="Texture2D" uid="uid://ukmpkmb1cjcq" path="res://Assets/UI/CreateMenu/TopBar/mouth_pressed.png" id="17_1sm4c"]
+[ext_resource type="Texture2D" uid="uid://cw3ln8851pjxh" path="res://Assets/UI/CreateMenu/Transform/out_select.png" id="17_jpet0"]
+[ext_resource type="Texture2D" uid="uid://6d3dhldbs1ke" path="res://Assets/UI/CreateMenu/Transform/out_hover.png" id="18_snek6"]
+[ext_resource type="Texture2D" uid="uid://cxy1mybp56kkm" path="res://Assets/UI/CreateMenu/TopBar/nose_hover.png" id="18_xgc1m"]
+[ext_resource type="Texture2D" uid="uid://f3d7r354j1o2" path="res://Assets/UI/CreateMenu/Transform/shrink_normal.png" id="19_hyemi"]
+[ext_resource type="Texture2D" uid="uid://emnvkv2t0g13" path="res://Assets/UI/CreateMenu/TopBar/mouth_normal.png" id="19_oxra4"]
+[ext_resource type="Texture2D" uid="uid://dmul7vro53fm2" path="res://Assets/UI/CreateMenu/Transform/shrink_select.png" id="20_5bb2i"]
+[ext_resource type="Texture2D" uid="uid://d0ijchqgpytex" path="res://Assets/UI/CreateMenu/TopBar/mouth_hover.png" id="20_sm25a"]
+[ext_resource type="Texture2D" uid="uid://dllnpbsbyechw" path="res://Assets/UI/CreateMenu/TopBar/facial_hair_normal.png" id="21_oenmp"]
+[ext_resource type="Texture2D" uid="uid://o3hkqe6hqm63" path="res://Assets/UI/CreateMenu/Transform/shrink_hover.png" id="21_wea6p"]
+[ext_resource type="Texture2D" uid="uid://bkvcfywt4qcub" path="res://Assets/UI/CreateMenu/TopBar/facial_hair_pressed.png" id="22_575ix"]
+[ext_resource type="Texture2D" uid="uid://dmv1gexpnwqcl" path="res://Assets/UI/CreateMenu/Transform/enlarge_normal.png" id="22_a0nqm"]
+[ext_resource type="Texture2D" uid="uid://d0x1osooi305x" path="res://Assets/UI/CreateMenu/Transform/enlarge_select.png" id="23_bv0xx"]
+[ext_resource type="Texture2D" uid="uid://mikemnh6qrwo" path="res://Assets/UI/CreateMenu/TopBar/facial_hair_hover.png" id="23_wust6"]
+[ext_resource type="Texture2D" uid="uid://dbk7kwrh5avl2" path="res://Assets/UI/CreateMenu/Transform/enlarge_hover.png" id="24_4ccex"]
+[ext_resource type="Texture2D" uid="uid://58g2ctqfduhq" path="res://Assets/UI/CreateMenu/TopBar/clothes_normal.png" id="24_wxhu7"]
+[ext_resource type="Texture2D" uid="uid://drhnwoabktsca" path="res://Assets/UI/CreateMenu/TopBar/clothes_pressed.png" id="25_efjoj"]
+[ext_resource type="Texture2D" uid="uid://bbvoysdf64u8h" path="res://Assets/UI/CreateMenu/Transform/clockwise_normal.png" id="25_gqv1j"]
+[ext_resource type="Texture2D" uid="uid://dyy0ecta78cbh" path="res://Assets/UI/CreateMenu/Transform/clockwise_select.png" id="26_ib23h"]
+[ext_resource type="Texture2D" uid="uid://d0wg2kp6lskvf" path="res://Assets/UI/CreateMenu/TopBar/clothes_hover.png" id="26_kyv18"]
+[ext_resource type="Texture2D" uid="uid://khyeu7uou3rs" path="res://Assets/UI/CreateMenu/TopBar/makeup_normal.png" id="27_wust6"]
+[ext_resource type="Texture2D" uid="uid://cptlmlh7osej" path="res://Assets/UI/CreateMenu/TopBar/body_normal.png" id="27_xxf1y"]
+[ext_resource type="Texture2D" uid="uid://xsvjpak7vq4h" path="res://Assets/UI/CreateMenu/Transform/clockwise_hover.png" id="27_yag61"]
+[ext_resource type="Texture2D" uid="uid://sa1sslur7caw" path="res://Assets/UI/CreateMenu/TopBar/body_pressed.png" id="28_a4rcm"]
+[ext_resource type="Texture2D" uid="uid://redoi2tasq7q" path="res://Assets/UI/CreateMenu/Transform/counter_clockwise_normal.png" id="28_o5bkk"]
+[ext_resource type="Texture2D" uid="uid://bgknscsmw5hfy" path="res://Assets/UI/CreateMenu/TopBar/makeup_pressed.png" id="28_wxhu7"]
+[ext_resource type="Texture2D" uid="uid://bcxss5cl6png7" path="res://Assets/UI/CreateMenu/TopBar/body_hover.png" id="29_2n7bp"]
+[ext_resource type="Texture2D" uid="uid://cvr8igmaifxuu" path="res://Assets/UI/CreateMenu/TopBar/makeup_hover.png" id="29_efjoj"]
+[ext_resource type="Texture2D" uid="uid://difufva54uk8d" path="res://Assets/UI/CreateMenu/Transform/counter_clockwise_select.png" id="29_jpet0"]
+[ext_resource type="Script" uid="uid://dblpccsf5k1ol" path="res://Scripts/character_creator_ui.gd" id="30_8lrf1"]
+[ext_resource type="Theme" uid="uid://yw620mq0wjxs" path="res://Themes/CharacterCreatorTheme.tres" id="30_cs2p1"]
+[ext_resource type="Texture2D" uid="uid://x83m1vpi2llk" path="res://Assets/UI/CreateMenu/Transform/counter_clockwise_hover.png" id="30_snek6"]
+[ext_resource type="Texture2D" uid="uid://bi2a8odgq76xi" path="res://Assets/UI/CreateMenu/Transform/sleeve_normal.png" id="55_442d8"]
+[ext_resource type="Texture2D" uid="uid://dqwoj7kx3bef6" path="res://Assets/background.png" id="55_cs2p1"]
+[ext_resource type="Texture2D" uid="uid://djskatk6oe5hu" path="res://Assets/UI/CreateMenu/Transform/sleeve_select.png" id="56_a132r"]
+[ext_resource type="Texture2D" uid="uid://bh1if2l8ejsym" path="res://Assets/UI/CreateMenu/Transform/sleeve_hover.png" id="57_5wcdr"]
+[ext_resource type="Script" uid="uid://bgwdajf3aoirp" path="res://Scripts/CharacterCreatorCamera.gd" id="58_a132r"]
+[ext_resource type="AudioStream" uid="uid://ckh22mkdop23t" path="res://Assets/Music/CreateMenuMusic/9jackjack8-aqua.mp3" id="60_sm25a"]
+[ext_resource type="AudioStream" uid="uid://cseoefac3bjvb" path="res://Assets/Music/CreateMenuMusic/9jackjack8-aquatic-ambience.mp3" id="61_oenmp"]
+[ext_resource type="AudioStream" uid="uid://bl5llaey075ly" path="res://Assets/Music/CreateMenuMusic/solarflex-space-ambient.mp3" id="62_575ix"]
+[ext_resource type="AudioStream" uid="uid://hmn68cl4hl4l" path="res://Assets/Music/CreateMenuMusic/9jackjack8-dreamwave.mp3" id="63_wust6"]
+[ext_resource type="AudioStream" uid="uid://c7acchkk752am" path="res://Assets/Music/CreateMenuMusic/9jackjack8-dreamy-glass.mp3" id="64_wxhu7"]
+[ext_resource type="AudioStream" uid="uid://bjn7gdnmikg73" path="res://Assets/Music/CreateMenuMusic/9jackjack8-ocean-bubbles.mp3" id="65_efjoj"]
+[ext_resource type="AudioStream" uid="uid://cgwh0xufieb2o" path="res://Assets/Music/CreateMenuMusic/9jackjack8-water-gloss.mp3" id="66_kyv18"]
+[ext_resource type="AudioStream" uid="uid://b3e12rsbpekss" path="res://Assets/Music/CreateMenuMusic/arpmedia-ambient-ambient-music.mp3" id="67_xxf1y"]
+[ext_resource type="AudioStream" uid="uid://dw43qku5humoq" path="res://Assets/Music/CreateMenuMusic/monume-ambient-ambient-music.mp3" id="68_a4rcm"]
+[ext_resource type="AudioStream" uid="uid://cx232e87dcgug" path="res://Assets/Music/CreateMenuMusic/morgan-ambient-calm.mp3" id="69_2n7bp"]
+[ext_resource type="AudioStream" uid="uid://dplqqkhajpnq5" path="res://Assets/Music/CreateMenuMusic/solarflex-dark-ambient.mp3" id="70_37mt3"]
+
+[sub_resource type="Environment" id="Environment_naii5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cs2p1"]
+
+[sub_resource type="AudioStreamPlaylist" id="AudioStreamPlaylist_xn7lj"]
+shuffle = true
+stream_count = 11
+stream_0 = ExtResource("60_sm25a")
+stream_1 = ExtResource("61_oenmp")
+stream_2 = ExtResource("63_wust6")
+stream_3 = ExtResource("64_wxhu7")
+stream_4 = ExtResource("65_efjoj")
+stream_5 = ExtResource("66_kyv18")
+stream_6 = ExtResource("67_xxf1y")
+stream_7 = ExtResource("68_a4rcm")
+stream_8 = ExtResource("69_2n7bp")
+stream_9 = ExtResource("70_37mt3")
+stream_10 = ExtResource("62_575ix")
+
+[node name="CharacterCreator" type="Node3D"]
+script = ExtResource("1_2g13a")
+
+[node name="Character" parent="." instance=ExtResource("2_qkqt1")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_naii5")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="WorldEnvironment"]
+transform = Transform3D(1, 0, 0, 0, 0.8500215, 0.5267481, 0, -0.5267481, 0.8500215, 0, -0.01957643, 2.3815556)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="UI" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_right = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("30_8lrf1")
+
+[node name="TopBar" type="HBoxContainer" parent="CanvasLayer/UI"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -920.0
+offset_top = 40.0
+offset_right = 758.0
+offset_bottom = 168.0
+grow_horizontal = 2
+theme_override_constants/separation = 16
+
+[node name="BodyButton" type="TextureButton" parent="CanvasLayer/UI/TopBar"]
+texture_filter = 1
+layout_mode = 2
+texture_normal = ExtResource("27_xxf1y")
+texture_pressed = ExtResource("28_a4rcm")
+texture_hover = ExtResource("29_2n7bp")
+texture_focused = ExtResource("29_2n7bp")
+
+[node name="HeadButton" type="TextureButton" parent="CanvasLayer/UI/TopBar"]
+texture_filter = 1
+layout_mode = 2
+texture_normal = ExtResource("4_mg1pg")
+texture_pressed = ExtResource("5_cs2p1")
+texture_hover = ExtResource("6_1wkbs")
+texture_focused = ExtResource("6_1wkbs")
+
+[node name="HairButton" type="TextureButton" parent="CanvasLayer/UI/TopBar"]
+texture_filter = 1
+layout_mode = 2
+texture_normal = ExtResource("7_cl3he")
+texture_pressed = ExtResource("8_442d8")
+texture_hover = ExtResource("9_a132r")
+texture_focused = ExtResource("9_a132r")
+
+[node name="EyebrowButton" type="TextureButton" parent="CanvasLayer/UI/TopBar"]
+texture_filter = 1
+layout_mode = 2
+texture_normal = ExtResource("10_5wcdr")
+texture_pressed = ExtResource("11_jpkqm")
+texture_hover = ExtResource("12_x4mmd")
+texture_focused = ExtResource("12_x4mmd")
+
+[node name="EyesButton" type="TextureButton" parent="CanvasLayer/UI/TopBar"]
+texture_filter = 1
+layout_mode = 2
+texture_normal = ExtResource("13_mnioa")
+texture_pressed = ExtResource("14_qtj4g")
+texture_hover = ExtResource("15_xqhxy")
+texture_focused = ExtResource("15_xqhxy")
+
+[node name="NoseButton" type="TextureButton" parent="CanvasLayer/UI/TopBar"]
+texture_filter = 1
+layout_mode = 2
+texture_normal = ExtResource("16_fxwws")
+texture_pressed = ExtResource("17_1sm4c")
+texture_hover = ExtResource("18_xgc1m")
+texture_focused = ExtResource("18_xgc1m")
+
+[node name="MouthButton" type="TextureButton" parent="CanvasLayer/UI/TopBar"]
+texture_filter = 1
+layout_mode = 2
+texture_normal = ExtResource("19_oxra4")
+texture_pressed = ExtResource("17_1sm4c")
+texture_hover = ExtResource("20_sm25a")
+texture_focused = ExtResource("20_sm25a")
+
+[node name="FacialHairButton" type="TextureButton" parent="CanvasLayer/UI/TopBar"]
+texture_filter = 1
+layout_mode = 2
+texture_normal = ExtResource("21_oenmp")
+texture_pressed = ExtResource("22_575ix")
+texture_hover = ExtResource("23_wust6")
+texture_focused = ExtResource("23_wust6")
+
+[node name="MakeupButton" type="TextureButton" parent="CanvasLayer/UI/TopBar"]
+texture_filter = 1
+layout_mode = 2
+texture_normal = ExtResource("27_wust6")
+texture_pressed = ExtResource("28_wxhu7")
+texture_hover = ExtResource("29_efjoj")
+texture_focused = ExtResource("29_efjoj")
+
+[node name="ClothingButton" type="TextureButton" parent="CanvasLayer/UI/TopBar"]
+texture_filter = 1
+layout_mode = 2
+texture_normal = ExtResource("24_wxhu7")
+texture_pressed = ExtResource("25_efjoj")
+texture_hover = ExtResource("26_kyv18")
+texture_focused = ExtResource("26_kyv18")
+
+[node name="ClothingButton3" type="TextureButton" parent="CanvasLayer/UI/TopBar"]
+texture_filter = 1
+layout_mode = 2
+texture_normal = ExtResource("24_wxhu7")
+texture_pressed = ExtResource("25_efjoj")
+texture_hover = ExtResource("26_kyv18")
+texture_focused = ExtResource("26_kyv18")
+
+[node name="LeftPanel" type="ScrollContainer" parent="CanvasLayer/UI"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 99.0
+offset_top = -348.0
+offset_right = 626.0
+offset_bottom = 312.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("30_cs2p1")
+scroll_vertical_custom_step = 256.0
+
+[node name="CenterContainer" type="HBoxContainer" parent="CanvasLayer/UI/LeftPanel"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="VSeparator" type="VSeparator" parent="CanvasLayer/UI/LeftPanel/CenterContainer"]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_cs2p1")
+
+[node name="OptionsGrid" type="GridContainer" parent="CanvasLayer/UI/LeftPanel/CenterContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 3
+
+[node name="BodyPanel" type="VBoxContainer" parent="CanvasLayer/UI"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 106.0
+offset_top = -335.0
+offset_right = 589.0
+offset_bottom = 273.35876
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("30_cs2p1")
+
+[node name="GenderRow" type="HBoxContainer" parent="CanvasLayer/UI/BodyPanel"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="MaleButton" type="Button" parent="CanvasLayer/UI/BodyPanel/GenderRow"]
+layout_mode = 2
+text = "Male
+"
+
+[node name="FemaleButton" type="Button" parent="CanvasLayer/UI/BodyPanel/GenderRow"]
+layout_mode = 2
+text = "Female"
+
+[node name="WeightSlider" type="HSlider" parent="CanvasLayer/UI/BodyPanel"]
+layout_mode = 2
+
+[node name="RightPanel" type="VBoxContainer" parent="CanvasLayer/UI"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -312.0
+offset_top = -372.0
+offset_right = -44.0
+offset_bottom = 327.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="TransformPanel" type="GridContainer" parent="CanvasLayer/UI/RightPanel"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 2
+
+[node name="UpButton" type="TextureButton" parent="CanvasLayer/UI/RightPanel/TransformPanel"]
+layout_mode = 2
+keep_pressed_outside = true
+texture_normal = ExtResource("7_4dvvm")
+texture_pressed = ExtResource("8_lsg0l")
+texture_hover = ExtResource("9_knnnk")
+texture_focused = ExtResource("9_knnnk")
+
+[node name="DownButton" type="TextureButton" parent="CanvasLayer/UI/RightPanel/TransformPanel"]
+layout_mode = 2
+action_mode = 0
+texture_normal = ExtResource("10_rx6us")
+texture_pressed = ExtResource("11_qkqt1")
+texture_hover = ExtResource("12_8lrf1")
+texture_focused = ExtResource("12_8lrf1")
+
+[node name="InButton" type="TextureButton" parent="CanvasLayer/UI/RightPanel/TransformPanel"]
+layout_mode = 2
+action_mode = 0
+texture_normal = ExtResource("13_gqv1j")
+texture_pressed = ExtResource("14_ib23h")
+texture_hover = ExtResource("15_yag61")
+texture_focused = ExtResource("15_yag61")
+
+[node name="OutButton" type="TextureButton" parent="CanvasLayer/UI/RightPanel/TransformPanel"]
+layout_mode = 2
+action_mode = 0
+texture_normal = ExtResource("16_o5bkk")
+texture_pressed = ExtResource("17_jpet0")
+texture_hover = ExtResource("18_snek6")
+texture_focused = ExtResource("18_snek6")
+
+[node name="ShrinkButton" type="TextureButton" parent="CanvasLayer/UI/RightPanel/TransformPanel"]
+layout_mode = 2
+action_mode = 0
+texture_normal = ExtResource("19_hyemi")
+texture_pressed = ExtResource("20_5bb2i")
+texture_hover = ExtResource("21_wea6p")
+texture_focused = ExtResource("21_wea6p")
+
+[node name="EnlargeButton" type="TextureButton" parent="CanvasLayer/UI/RightPanel/TransformPanel"]
+layout_mode = 2
+action_mode = 0
+texture_normal = ExtResource("22_a0nqm")
+texture_pressed = ExtResource("23_bv0xx")
+texture_hover = ExtResource("24_4ccex")
+texture_focused = ExtResource("24_4ccex")
+
+[node name="ClockwiseButton" type="TextureButton" parent="CanvasLayer/UI/RightPanel/TransformPanel"]
+layout_mode = 2
+action_mode = 0
+texture_normal = ExtResource("25_gqv1j")
+texture_pressed = ExtResource("26_ib23h")
+texture_hover = ExtResource("27_yag61")
+texture_focused = ExtResource("27_yag61")
+
+[node name="CounterClockwiseButton" type="TextureButton" parent="CanvasLayer/UI/RightPanel/TransformPanel"]
+layout_mode = 2
+action_mode = 0
+texture_normal = ExtResource("28_o5bkk")
+texture_pressed = ExtResource("29_jpet0")
+texture_hover = ExtResource("30_snek6")
+texture_focused = ExtResource("30_snek6")
+
+[node name="SleeveButton" type="TextureButton" parent="CanvasLayer/UI/RightPanel/TransformPanel"]
+custom_minimum_size = Vector2(128, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("55_442d8")
+texture_pressed = ExtResource("56_a132r")
+texture_hover = ExtResource("57_5wcdr")
+texture_focused = ExtResource("57_5wcdr")
+
+[node name="ColorPanel" type="VBoxContainer" parent="CanvasLayer/UI/RightPanel"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="SubBar" type="HBoxContainer" parent="CanvasLayer/UI"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 205.0
+offset_right = 20.0
+offset_bottom = 245.0
+grow_horizontal = 2
+
+[node name="BeardButton" type="TextureButton" parent="CanvasLayer/UI/SubBar"]
+layout_mode = 2
+
+[node name="MoustacheButton" type="TextureButton" parent="CanvasLayer/UI/SubBar"]
+layout_mode = 2
+
+[node name="BlemishButton" type="TextureButton" parent="CanvasLayer/UI/SubBar"]
+visible = false
+layout_mode = 2
+
+[node name="WrinkleButton" type="TextureButton" parent="CanvasLayer/UI/SubBar"]
+layout_mode = 2
+
+[node name="MakeupButton" type="TextureButton" parent="CanvasLayer/UI/SubBar"]
+visible = false
+layout_mode = 2
+
+[node name="CreatorCamera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4885154, 0.63979673)
+projection = 2
+size = 0.05
+frustum_offset = Vector2(0.018, 0)
+script = ExtResource("58_a132r")
+
+[node name="Sprite3D" type="Sprite3D" parent="."]
+transform = Transform3D(0.35759658, 0, 0, 0, 0.35759658, 0, 0, 0, 1, 0, 2.6982493, -1.8133688)
+texture = ExtResource("55_cs2p1")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamPlaylist_xn7lj")
+volume_db = -21.818
+autoplay = true

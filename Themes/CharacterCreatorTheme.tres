@@ -1,0 +1,28 @@
+[gd_resource type="Theme" load_steps=5 format=3 uid="uid://yw620mq0wjxs"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_syy7j"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0, 0.5019608, 1, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e6cx7"]
+bg_color = Color(1, 0.47058824, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xqtgm"]
+bg_color = Color(1, 0.5567564, 0.14881685, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mr8y0"]
+bg_color = Color(1, 0.7175551, 0.51378334, 1)
+
+[resource]
+ScrollContainer/styles/panel = SubResource("StyleBoxFlat_syy7j")
+VScrollBar/styles/grabber = SubResource("StyleBoxFlat_e6cx7")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxFlat_xqtgm")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxFlat_mr8y0")

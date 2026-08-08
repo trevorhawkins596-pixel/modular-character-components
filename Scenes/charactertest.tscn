@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://dovsid6jmpw6n"]
+
+[ext_resource type="PackedScene" uid="uid://bikxavfjoiekn" path="res://Scenes/CreateACharacter/ModularCharacterParts/Character.tscn" id="1_lnkpa"]
+
+[sub_resource type="Environment" id="Environment_lnkpa"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="Character" parent="." instance=ExtResource("1_lnkpa")]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9953003, 1.5148315)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_lnkpa")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="WorldEnvironment"]
+transform = Transform3D(1, 0, 0, 0, 0.8500215, 0.5267481, 0, -0.5267481, 0.8500215, 0, -0.01957643, 2.3815556)

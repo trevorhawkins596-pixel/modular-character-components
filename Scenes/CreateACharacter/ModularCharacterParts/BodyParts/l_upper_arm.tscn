@@ -1,0 +1,115 @@
+[gd_scene load_steps=4 format=4 uid="uid://dx714fwbekxat"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_38bdx"]
+resource_name = "LUpperArm"
+cull_mode = 2
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_67eu5"]
+resource_name = "AnimatedModular_BodyParts_026"
+_blend_shape_names = PackedStringArray("Weight", "Sex")
+_surfaces = [{
+"aabb": AABB(-0.46592107, 1.0672773, -0.10365244, 0.28060514, 0.14391232, 0.15803646),
+"attribute_data": PackedByteArray("AAAAAAAAAAAAACg+AADNPgAAKD4AAAAAAAAAAAAA9D4AACg+AAD5PgAArD4AAM0+AACAPgAAAAAAAKw+AAAAAAAAAD8AAAAAAAAAPwAAxj4AADI/AAAAAAAAMj8AAMc+AABePwAAuz4AAEc/AAAAAAAAXD8AAAAAAACAPwAAAAAAAIA/AADzPgAAXj8AAOQ+AAAAAAAAQj4AACg+AABCPgAAAAAAAL0+AACsPgAAQj4AAAA/AABCPgAAMj8AAEI+AABcPwAAQj4AAIA/AAAyPgAAgD8AALo+"),
+"blend_shapes": PackedByteArray("yGlKvmfSkT+nWTI9d+3dvkMImz/KtXM8d8M9vkMImz+wtXM8xVfsvmfSkT/FwV49NY3uvkMImz/ZtXM8ldLcvkMImz+TXYO9d8M9vkMImz/Czcm8eMM9vkMImz+XXYO9eMM9vmfSkT+7R9S9Q2fZvmfSkT+7R9S9IhyAvouciD+TXYO9SEXkvouciD+QXYO9Uc3dvouciD/htXM8IhyAvouciD+zzcm8IRyAvouciD/NtXM8yGlKvmfSkT+nWTI9xVfsvmfSkT/FwV49ARbsvouciD/vtXM8Cv2lvmfSkT+/wV49Cv2lvkMImz/GtXM8FSrVvmfSkT/DwV49C/2lvkMImz+UXYO9C/2lvmfSkT+5R9S9VAe0vouciD+RXYO9VAe0vouciD/dtXM8Cv2lvmfSkT+/wV49FSrVvmfSkT/DwV49uGIwlC6fBAXxfx7QnS9NAEh9ddIl1vgCAoDBf8h6uQIcgJzP/C9wAD5Q9//K0El/TXYB+x375X+yUEj7HizXf4wVFt+MW0l3bP/x/xttzXbTSJkOcWPzTxlQEwAgdeNVO4AhMG2NgypFcxYazIHJOKZzLzaNnzwwuGIwlFm1JRsCgMF/eJHWCP1/UjB+kPQqDIODf76EjgL+gL/OlzANAP9//3+CfL4BaVD//4HQ3X8AAAAAEmgJdGlQAABxcRZV6oCpMEmNZioMg4N/M5eFC/9//39xlbgKyGlKviqMkT+5zwE9d+3dvgDjmD8/qAo8d8M9vgDjmD8XqAo8xVfsviqMkT8lyio9NY3uvgDjmD9JqAo8ldLcvv/imD8Qlm29d8M9vgDjmD8U7Mq8eMM9vv/imD8alm29eMM9viqMkT8U27q9Q2fZviqMkT8R27q9PzRjvlQ1ij8Ulm29SEXkvlQ1ij8Llm29Uc3dvlQ1ij9XqAo8PzRjvlQ1ij8I7Mq8PzRjvlQ1ij8yqAo8yGlKviqMkT+5zwE9xVfsviqMkT8lyio9ARbsvlQ1ij9gqAo8Cv2lviqMkT8gyio9Cv2lvgDjmD8wqAo8FirVviqMkT8iyio9C/2lvv/imD8Vlm29C/2lviqMkT8R27q9VAe0vlQ1ij8Plm29VAe0vlQ1ij9HqAo8Cv2lviqMkT8gyio9FirVviqMkT8iyio9CGBNjsSYgAUNgCbRey5zACR9d9O+19MDAoAjgMZ5CwPsfzfRYC58AKqu+v/z0Sl/TXYB+x375X94UUj7USvXfycQmtxSYrZ3SwAJADJq+HShS2MOlWfET6muDgAjc/lUvn/OLu6PmCtFcxYazIHJOHFzVjPKk+YuCGBNjpGt1xgCgCOAWZWdCgGAvC6QkzQst4Llf7iEXALqgG/P8i8OAP9//3+yeyYCM1H//0zR3H8AAAAAbme3czNRAACcbjhUtIDqLw2O1Cq3guV/fpz8Df9//38FmgMN"),
+"bone_aabbs": [AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(-0.22187899, 1.0747689, -0.0968117, 0.03656304, 0.12475717, 0.13322577), AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(0, 0, 0, -1, -1, -1), AABB(-0.46592107, 1.0747689, -0.0968117, 0.28060514, 0.12475717, 0.14405727), AABB(-0.46592107, 1.0747689, -0.0968117, 0.28060514, 0.12475717, 0.14405727), AABB(-0.46592107, 1.0747689, -0.096811675, 0.24404208, 0.124767184, 0.14405724)],
+"format": 34359745559,
+"index_count": 90,
+"index_data": PackedByteArray("EgACAAAAEgATAAIAFAATABIAFQACABMAAgAVAAYAFAABABMAAQAVABMAAwABABQAAwAEAAEABgAVAAcAAQAFABUAFQAIAAcABQAWABUAFQAWAAgABQAJABYAFgAKAAgACQAXABYAFgAXAAoACQALABcAGAAKABcACwAYABcACgAYAA0ADQAYAA4AGAAPAA4ACwAMABgAGAAZAA8ADAAZABgADAAaABkAEQAaAAwAEQAQABoA"),
+"lods": [5.0504494, PackedByteArray("AAABAAIAAwABAAAAAwAEAAEABQACAAEAAgAFAAYABgAFAAcABQAIAAcABQAJAAgACQAKAAgACQALAAoADAAKAAsACgAMAA0ADQAMAA4ADAAPAA4ADAAQAA8AEQAQAAwA")],
+"material": SubResource("StandardMaterial3D_38bdx"),
+"name": "LUpperArm",
+"primitive": 3,
+"skin_data": PackedByteArray("CwAMAAMAAABZnLQ88CYAAAwADQALAAAAP9bMHvMKAAALAAMADAAAADWcUzp1KQAADAANAAsAAADfk05r0AAAAAwADQALAAAAlpiYZtAAAAAMAA0ACwAAAKPeORYiCwAACwAMAAMAAABmnz88WCQAAAsADAADAAAAQqamQRYYAAALAAwAAwAAAE2cDUqkGQAADAANAAsAAABL6BoPmQgAAAwACwADAA0Ad6fnVYACHwAMAA0ACwAAAKm0cEfkAwAADAANAAsAAABGvaM9FAUAAAwACwADAA0AgaTaWG8CMgAMAAsAAwANAK2kU1m8AUEACwAMAAMAAABZnLQ88CYAAAwADQALAAAA35NOa9AAAAAMAA0ACwAAACCIs3YrAQAADAALAA0AAADt5dQYPAEAAAwACwANAAAAaNT8KpkAAAAMAA0ACwAAAI3iPBQ0CQAADAALAA0AAAAdzJwzRAAAAAwACwANAAAA/dYmKNoAAAAMAAsADQAAAH/iaBYXBwAADAALAA0AAABn5hQRgwgAAAwACwANAAAA7eXUGDwBAAAMAA0ACwAAAI3iPBQ0CQAA"),
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 27,
+"vertex_data": PackedByteArray("yGlKvg2OkT9yHBU9d+3dvhKKmT8/Azg8d8M9vhKKmT8cAzg8xVfsvg2OkT+ShEE9NY3uvhKKmT9KAzg8ldLcvhKKmT+pBnm9d8M9vhKKmT/rBcu8eMM9vhKKmT+yBnm9eMM9vgyOkT82Rca9Q2fZvgyOkT8zRca9PzRjvgeSiT+rBnm9SEXkvgeSiT+jBnm9Uc3dvgeSiT9WAzg8PzRjvgeSiT/eBcu8PzRjvgeSiT82Azg8yGlKvg2OkT9yHBU9xVfsvg2OkT+ShEE9ARbsvgeSiT9hAzg8Cv2lvg2OkT+MhEE9Cv2lvhKKmT8zAzg8FirVvg2OkT+PhEE9C/2lvhKKmT+sBnm9C/2lvgyOkT8zRca9VAe0vgeSiT+mBnm9VAe0vgeSiT9LAzg8Cv2lvg2OkT+MhEE9FirVvg2OkT+PhEE9zl/zjC2WnAT/fyPRkS5kAEZ9QtNB13wDAoD/fzt64gL/fyXRgi53ACVR//+20Tl/TXYB+x375X9qUUj7YCvXf8oOFtwgZN13AAAAAHVrunUBTFcOZGkHUCVRAADxczdV/3/bLumOTCtFcxYazIHJOKJz5DJFkrIuzl/zjGmr3hcCgP9/ypPlCf9/2S5Zku4r6YLcf8uEaAL9gFXPADANAP9//38EfP0BJVH//z7R3X8AAAAA1WhqdCVRAADEb3RUx4AIMCONoCrpgtx/gpoCDf9//389mB8M")
+}]
+blend_shape_mode = 0
+metadata/extras = {
+"targetNames": ["Weight", "Sex"]
+}
+
+[sub_resource type="Skin" id="Skin_afx61"]
+resource_name = "Skin"
+bind_count = 25
+bind/0/name = &"mixamorig_Hips"
+bind/0/bone = -1
+bind/0/pose = Transform3D(100, 0, 0, 0, 100, -7.5497896e-06, 0, 7.5497896e-06, 100, 0, -68.53555, 3.6277714)
+bind/1/name = &"mixamorig_Spine"
+bind/1/bone = -1
+bind/1/pose = Transform3D(100, 0, 0, 0, 99.99007, 1.4101295, 0, -1.4101295, 99.99007, 0, -79.25394, 4.593856)
+bind/2/name = &"mixamorig_Spine1"
+bind/2/bone = -1
+bind/2/pose = Transform3D(100, 0, 0, 0, 99.99007, 1.4101304, 0, -1.4101304, 99.99007, 0, -91.826355, 4.593857)
+bind/3/name = &"mixamorig_Spine2"
+bind/3/bone = -1
+bind/3/pose = Transform3D(100, 0, 0, 0, 99.99007, 1.4101355, 0, -1.4101355, 99.99007, 0, -106.19482, 4.5938625)
+bind/4/name = &"mixamorig_Neck"
+bind/4/bone = -1
+bind/4/pose = Transform3D(100, 0, 0, 0, 100, -7.642922e-06, 0, 7.642922e-06, 100, 0, -122.41198, 2.8679638)
+bind/5/name = &"mixamorig_Head"
+bind/5/bone = -1
+bind/5/pose = Transform3D(100, 0, 0, 0, 100, -7.552033e-06, 0, 7.552033e-06, 100, 0, -128.87334, 2.8497784)
+bind/6/name = &"mixamorig_HeadTop_End"
+bind/6/bone = -1
+bind/6/pose = Transform3D(100, 0, 0, 0, 100, -7.552033e-06, 0, 7.552033e-06, 100, 0, -165.76173, 2.7459574)
+bind/7/name = &"mixamorig_LeftShoulder"
+bind/7/bone = -1
+bind/7/pose = Transform3D(0.44651386, 1.4159588, -99.988976, 93.66829, -35.017765, -0.07760823, -35.015003, -93.65763, -1.4826642, -4.600015, 35.42808, 114.53882)
+bind/8/name = &"mixamorig_LeftArm"
+bind/8/bone = -1
+bind/8/pose = Transform3D(2.0271902, 0.82481855, -99.97605, 99.94466, -2.6542823, 2.004651, -2.6371129, -99.96136, -0.87817127, -4.2544503, -17.872715, 114.98056)
+bind/9/name = &"mixamorig_LeftForeArm"
+bind/9/bone = -1
+bind/9/pose = Transform3D(-1.0154109, 0.9051938, -99.99072, 99.98497, -1.3935221, -1.0279727, -1.4026998, -99.986176, -0.8909101, -2.9376438, -44.728615, 114.437004)
+bind/10/name = &"mixamorig_LeftHand"
+bind/10/bone = -1
+bind/10/pose = Transform3D(-1.0154103, 0.90519434, -99.99072, 99.98497, -1.3935517, -1.0279723, -1.4027294, -99.986176, -0.8909102, -2.937645, -70.85641, 114.43703)
+bind/11/name = &"mixamorig_RightShoulder"
+bind/11/bone = -1
+bind/11/pose = Transform3D(0.61249804, -1.4167538, 99.988075, -93.66828, -35.01776, 0.077595174, 35.012497, -93.65761, -1.5415308, 4.6008325, 35.432537, 114.53712)
+bind/12/name = &"mixamorig_RightArm"
+bind/12/bone = -1
+bind/12/pose = Transform3D(2.7570343, -0.6145952, 99.960106, -99.927246, -2.653782, 2.7397966, 2.6358914, -99.96289, -0.68731695, 4.131539, -17.849379, 114.98779)
+bind/13/name = &"mixamorig_RightForeArm"
+bind/13/bone = -1
+bind/13/pose = Transform3D(-1.0759665, -0.71588534, 99.99164, -99.98441, -1.3934798, -1.0858791, 1.401144, -99.987724, -0.7007838, 2.4729364, -44.727367, 114.444115)
+bind/14/name = &"mixamorig_RightHand"
+bind/14/bone = -1
+bind/14/pose = Transform3D(-1.0759631, -0.71588755, 99.99164, -99.984406, -1.3935677, -1.0858765, 1.4012321, -99.98772, -0.70078516, 2.472941, -70.85524, 114.44417)
+bind/15/name = &"mixamorig_LeftUpLeg"
+bind/15/bone = -1
+bind/15/pose = Transform3D(-98.538795, -17.034323, 0.067523114, 17.034458, -98.53768, 0.39045796, 8.604701e-06, 0.396252, 99.999214, 18.05936, 60.361042, 1.5897033)
+bind/16/name = &"mixamorig_LeftLeg"
+bind/16/bone = -1
+bind/16/pose = Transform3D(-99.738075, -7.2376, 0.029188659, 7.2311053, -99.664215, -3.841595, 0.3071134, -3.8294115, 99.92617, 14.79362, 33.761425, 3.0226433)
+bind/17/name = &"mixamorig_LeftFoot"
+bind/17/bone = -1
+bind/17/pose = Transform3D(-99.55301, -6.977482, -6.3702703, -2.386392, -46.66862, 88.410095, -9.141702, 88.16663, 46.293354, 14.569678, 6.158691, -3.7213852)
+bind/18/name = &"mixamorig_LeftToeBase"
+bind/18/bone = -1
+bind/18/pose = Transform3D(-97.94987, 18.78775, 7.273609, 7.1129403, -1.5288877, 99.73498, 18.849287, 98.20735, 0.16118231, 12.873631, -11.249824, -2.9088838)
+bind/19/name = &"mixamorig_LeftToe_End"
+bind/19/bone = -1
+bind/19/pose = Transform3D(-97.94987, 18.787823, 7.2736096, 7.1129413, -1.5288882, 99.735, 18.849358, 98.20734, 0.16117722, 12.873628, -18.963928, -2.9088933)
+bind/20/name = &"mixamorig_RightUpLeg"
+bind/20/bone = -1
+bind/20/pose = Transform3D(-98.5387, 17.034422, -0.050745647, -17.034496, -98.538025, 0.29348198, -3.5420644e-06, 0.29783615, 99.99958, -18.059105, 60.359474, 1.6484833)
+bind/21/name = &"mixamorig_RightLeg"
+bind/21/bone = -1
+bind/21/pose = Transform3D(-99.738014, 7.2371907, -0.021827504, -7.2329354, -99.68892, -3.1313047, -0.24836995, -3.1215155, 99.95098, -14.793347, 33.781303, 2.8081858)
+bind/22/name = &"mixamorig_RightFoot"
+bind/22/bone = -1
+bind/22/pose = Transform3D(-99.54355, 7.019162, 6.469945, 2.410015, -47.102093, 88.179276, 9.236913, 87.93249, 46.717834, -14.579722, 6.034168, -3.759657)
+bind/23/name = &"mixamorig_RightToeBase"
+bind/23/bone = -1
+bind/23/pose = Transform3D(-98.08594, -18.16303, -7.0213246, -6.868997, -1.4672042, 99.75304, -18.221275, 98.32573, 0.19150257, -12.918787, -11.233382, -2.8260047)
+bind/24/name = &"mixamorig_RightToe_End"
+bind/24/bone = -1
+bind/24/pose = Transform3D(-98.085915, -18.163076, -7.0213275, -6.868999, -1.467205, 99.75303, -18.221321, 98.32572, 0.19149981, -12.918784, -19.22051, -2.8260107)
+
+[node name="LUpperArm" type="MeshInstance3D"]
+mesh = SubResource("ArrayMesh_67eu5")
+skin = SubResource("Skin_afx61")
+blend_shapes/Weight = 0.0
+blend_shapes/Sex = 0.0
